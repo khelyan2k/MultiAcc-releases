@@ -38,7 +38,8 @@ Switch accounts in one click, run several Roblox accounts at once. Lightweight, 
 - Dashboard with the active account of each platform and your recently played games.
 - French and English interface, language chosen during installation.
 - Built-in release notes (*What's new*).
-- **Automatic updates**: new versions are detected at startup and installed in one click.
+- **Automatic updates**: new versions are detected at startup and installed in one click, or automatically if you prefer.
+- **Windows startup (optional)**: launch with Windows, in the background in the notification area if you like.
 - Small and fast: ~4.5 MB app, ~1.8 MB installer, no background activity.
 
 ## Screenshots
@@ -80,7 +81,7 @@ Transparency matters for an app that handles game accounts. Here is exactly what
 
 At startup, MultiAcc reads the `latest.json` file of the [latest release](https://github.com/khelyan2k/MultiAcc-releases/releases/latest). When a new version is available, a banner offers to install it.
 Every update is **signed**: MultiAcc checks the signature with the public key built into the app before installing anything. A modified package is rejected.
-The startup check can be turned off in *Settings → Updates*.
+The startup check can be turned off in *Settings → Updates*, and *Install automatically* installs updates without asking.
 
 ## Privacy and security
 

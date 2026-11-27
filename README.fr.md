@@ -38,7 +38,8 @@ Changez de compte en un clic, lancez plusieurs comptes Roblox en même temps. L�
 - Dashboard avec le compte actif de chaque plateforme et les derniers jeux lancés.
 - Interface en français et en anglais, langue choisie dès l'installation.
 - Notes de version intégrées (*Nouveautés*).
-- **Mises à jour automatiques** : les nouvelles versions sont détectées au démarrage et installées en un clic.
+- **Mises à jour automatiques** : les nouvelles versions sont détectées au démarrage et installées en un clic, ou automatiquement si vous le souhaitez.
+- **Démarrage avec Windows (option)** : lancement à l'ouverture de session, en arrière-plan dans la zone de notification si vous le souhaitez.
 - Petit et rapide : application de ~4,5 Mo, installeur de ~1,8 Mo, aucune activité en arrière-plan.
 
 ## Captures d'écran
@@ -80,7 +81,7 @@ La transparence est essentielle pour une application qui gère des comptes de je
 
 Au démarrage, MultiAcc lit le fichier `latest.json` de la [dernière version](https://github.com/khelyan2k/MultiAcc-releases/releases/latest). Si une nouvelle version existe, un bandeau propose de l'installer.
 Chaque mise à jour est **signée** : MultiAcc vérifie la signature avec la clé publique intégrée à l'application avant toute installation. Un paquet modifié est refusé.
-La vérification au démarrage se désactive dans *Paramètres → Mises à jour*.
+La vérification au démarrage se désactive dans *Paramètres → Mises à jour*, et *Installer automatiquement* installe les mises à jour sans demander.
 
 ## Confidentialité et sécurité
 

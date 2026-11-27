@@ -2,6 +2,23 @@
 
 **English** · [Français](#français)
 
+## [1.1.0] - 2026-11-27
+
+Windows startup and automatic updates.
+
+### Added
+- Launch MultiAcc when you sign in to Windows (optional).
+- Start in the background in the notification area, without opening a window.
+- Notification area icon: open or quit MultiAcc.
+- Automatic installation of updates (optional).
+
+### Improved
+- Memory usage kept to a minimum while MultiAcc runs in the background.
+
+### Fixed
+- The installer always offers the language choice on a new installation.
+- Updating no longer overrides the language chosen in the settings.
+
 ## [1.0.0] - 2026-11-27
 
 First public release.
@@ -30,6 +47,23 @@ First public release.
 ---
 
 # Français
+
+## [1.1.0] - 27/11/2026
+
+Démarrage avec Windows et mises à jour automatiques.
+
+### Nouveautés
+- Lancement de MultiAcc à l'ouverture de session Windows (option).
+- Démarrage en arrière-plan dans la zone de notification, sans ouvrir de fenêtre.
+- Icône dans la zone de notification : ouvrir MultiAcc ou le quitter.
+- Installation automatique des mises à jour (option).
+
+### Améliorations
+- Mémoire réduite au minimum tant que MultiAcc fonctionne en arrière-plan.
+
+### Corrections
+- L'installeur propose toujours le choix de la langue lors d'une nouvelle installation.
+- Une mise à jour ne remplace plus la langue choisie dans les paramètres.
 
 ## [1.0.0] - 27/11/2026
 
