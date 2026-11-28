@@ -21,7 +21,7 @@ and run several Roblox accounts at the same time.
 
 <br />
 
-<img src="docs/screenshots/en-dashboard.png" alt="MultiAcc dashboard" width="900" />
+<img src="docs/demo-en.gif" alt="MultiAcc demo: dashboard, platforms and settings" width="900" />
 
 </div>
 
@@ -85,8 +85,10 @@ and run several Roblox accounts at the same time.
 
 ## Screenshots
 
-| Epic Games | Riot Games |
+| Dashboard | What's new |
 |:---:|:---:|
+| <img src="docs/screenshots/en-dashboard.png" alt="Dashboard" /> | <img src="docs/screenshots/en-changelog.png" alt="What's new page" /> |
+| **Epic Games** | **Riot Games** |
 | <img src="docs/screenshots/en-epic.png" alt="Epic Games page" /> | <img src="docs/screenshots/en-riot.png" alt="Riot Games page" /> |
 | **Ubisoft Connect** | **Rockstar Games** |
 | <img src="docs/screenshots/en-ubisoft.png" alt="Ubisoft Connect page" /> | <img src="docs/screenshots/en-rockstar.png" alt="Rockstar Games page" /> |
