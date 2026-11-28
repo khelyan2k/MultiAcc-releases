@@ -11,9 +11,11 @@ Include the MultiAcc version, your Windows version, the steps to reproduce and t
 
 ## What MultiAcc protects
 
-- Saved sessions (Epic Games launcher session, Roblox session cookie) are encrypted with Windows DPAPI, tied to your Windows user account.
+- Saved sessions (Epic Games, Riot Games, Ubisoft Connect and Rockstar Games launcher sessions, Roblox session cookie) are encrypted with Windows DPAPI, tied to your Windows user account.
+- Accounts are recognised by their public ID only: no email or password is read.
 - No password is ever stored.
-- Network requests are limited to official Roblox HTTPS endpoints and the GitHub releases page (update check).
+- Network requests are limited to official Roblox HTTPS endpoints and the GitHub releases page (update check). Nothing is sent for Epic Games, Riot Games, Ubisoft Connect or Rockstar Games.
+- Games, launchers and anti-cheat systems are never modified or bypassed.
 - Updates are signed; a package whose signature does not match the key built into the app is rejected.
 - Logs never contain cookies, tickets or tokens.
 
@@ -34,9 +36,11 @@ Indiquez la version de MultiAcc, votre version de Windows, les étapes pour repr
 
 ## Ce que MultiAcc protège
 
-- Les sessions enregistrées (session du launcher Epic Games, cookie de session Roblox) sont chiffrées avec Windows DPAPI, liées à votre compte Windows.
+- Les sessions enregistrées (sessions des launchers Epic Games, Riot Games, Ubisoft Connect et Rockstar Games, cookie de session Roblox) sont chiffrées avec Windows DPAPI, liées à votre compte Windows.
+- Les comptes sont reconnus uniquement par leur identifiant public : aucun e-mail ni mot de passe n'est lu.
 - Aucun mot de passe n'est jamais enregistré.
-- Les requêtes réseau se limitent aux adresses HTTPS officielles de Roblox et à la page des versions GitHub (mises à jour).
+- Les requêtes réseau se limitent aux adresses HTTPS officielles de Roblox et à la page des versions GitHub (mises à jour). Rien n'est envoyé pour Epic Games, Riot Games, Ubisoft Connect ou Rockstar Games.
+- Les jeux, launchers et anti-triche ne sont jamais modifiés ni contournés.
 - Les mises à jour sont signées ; un paquet dont la signature ne correspond pas à la clé intégrée est refusé.
 - Les logs ne contiennent jamais de cookie, de ticket ni de jeton.
 

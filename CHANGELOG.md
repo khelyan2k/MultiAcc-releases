@@ -2,6 +2,29 @@
 
 **English** · [Français](#français)
 
+## [1.2.0] - 2026-11-28
+
+Riot Games, Ubisoft Connect and Rockstar Games.
+
+### Added
+- Riot Games: multiple Riot accounts, one-click switching and launching League of Legends, VALORANT, TFT…
+- Ubisoft Connect: multiple Ubisoft accounts, one-click switching and launching installed games.
+- Rockstar Games: multiple Social Club accounts, one-click switching and launching installed games.
+- Favorite games: a star to show your favorite games first.
+- Customizable sidebar: platform order and hidden platforms, also applied to the Dashboard.
+- Search in the list of installed games.
+- "Open folder" button to access a game's install folder.
+
+### Improved
+- Clearer Dashboard: four platforms at a time, the others with the arrows.
+- The Epic Games Launcher restarts in the background when switching accounts, without taking focus.
+- Roblox: the selected account also applies when Roblox is launched outside MultiAcc.
+- Epic games launch directly with the active account ("Play as" selector removed).
+- The installer offers the choice between English and French at every manual installation, including over an existing version.
+
+### Security
+- Riot and Ubisoft accounts are recognised by their public ID: no email or password is read.
+
 ## [1.1.0] - 2026-11-27
 
 Windows startup and automatic updates.
@@ -47,6 +70,29 @@ First public release.
 ---
 
 # Français
+
+## [1.2.0] - 28/11/2026
+
+Riot Games, Ubisoft Connect et Rockstar Games.
+
+### Nouveautés
+- Riot Games : plusieurs comptes Riot, changement en un clic et lancement de League of Legends, VALORANT, TFT…
+- Ubisoft Connect : plusieurs comptes Ubisoft, changement en un clic et lancement des jeux installés.
+- Rockstar Games : plusieurs comptes Social Club, changement en un clic et lancement des jeux installés.
+- Jeux favoris : une étoile pour afficher vos jeux préférés en premier.
+- Barre latérale personnalisable : ordre des plateformes et plateformes masquées, aussi appliqués au Dashboard.
+- Recherche dans la liste des jeux installés.
+- Bouton « Ouvrir le répertoire » pour accéder au dossier d'un jeu.
+
+### Améliorations
+- Dashboard plus lisible : quatre plateformes à la fois, les suivantes avec les flèches.
+- Le launcher Epic Games redémarre en arrière-plan lors d'un changement de compte, sans passer au premier plan.
+- Roblox : le compte sélectionné s'applique aussi quand Roblox est lancé hors de MultiAcc.
+- Les jeux Epic se lancent directement avec le compte actif (sélecteur « Jouer avec » retiré).
+- L'installeur propose le choix entre français et anglais à chaque installation manuelle, y compris par-dessus une version existante.
+
+### Sécurité
+- Comptes Riot et Ubisoft reconnus par leur identifiant public : aucun e-mail ni mot de passe n'est lu.
 
 ## [1.1.0] - 27/11/2026
 
