@@ -69,6 +69,7 @@ and run several Roblox accounts at the same time.
 - Installed games detected automatically for each platform, with search.
 - **Play** launches the game with the active account; **Open folder** opens its install folder.
 - **Favorite games** (star) are always shown first.
+- **Play** stays greyed out ("Signing in…") while the launcher signs in the account, and while a game is open on launchers that run one game at a time. Detection reads the launcher's own state, so it adapts to every PC.
 
 **Roblox**
 - Accounts added through the **official roblox.com sign-in page** (captcha and 2FA handled by Roblox).

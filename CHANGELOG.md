@@ -2,6 +2,18 @@
 
 **English** · [Français](#français)
 
+## [1.2.1] - 2026-12-05
+
+More reliable game launching.
+
+### Improved
+- After an account switch, MultiAcc detects when the launcher has finished signing in: the Play button shows "Signing in…" and stays greyed out until then (Epic Games, Riot Games, Ubisoft Connect, Rockstar Games).
+- Open games are detected live: no second game on Ubisoft Connect and Rockstar Games, which run one game at a time, and no account switch during a game.
+- The Dashboard shows when a launcher is signing in an account, and greys out relaunching recent games while it is not possible.
+
+### Fixed
+- Roblox: multi-instance could turn itself off and require restarting Roblox. It now stays active as long as MultiAcc is open, even after MultiAcc restarts.
+
 ## [1.2.0] - 2026-11-28
 
 Riot Games, Ubisoft Connect and Rockstar Games.
@@ -70,6 +82,18 @@ First public release.
 ---
 
 # Français
+
+## [1.2.1] - 05/12/2026
+
+Lancement des jeux plus fiable.
+
+### Améliorations
+- Après un changement de compte, MultiAcc détecte quand le launcher a fini de connecter le compte : le bouton Jouer affiche « Connexion… » et reste grisé jusque-là (Epic Games, Riot Games, Ubisoft Connect, Rockstar Games).
+- Les jeux ouverts sont détectés en direct : pas de second jeu sur Ubisoft Connect et Rockstar Games, qui n'en lancent qu'un à la fois, ni de changement de compte pendant une partie.
+- Le Dashboard indique quand un launcher connecte un compte, et grise la relance des derniers jeux tant que ce n'est pas possible.
+
+### Corrections
+- Roblox : le multi-instance pouvait se désactiver de lui-même et obliger à relancer Roblox. Il reste maintenant actif tant que MultiAcc est ouvert, même après un redémarrage de MultiAcc.
 
 ## [1.2.0] - 28/11/2026
 

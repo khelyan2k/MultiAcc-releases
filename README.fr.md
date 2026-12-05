@@ -69,6 +69,7 @@ et lancez plusieurs comptes Roblox en même temps.
 - Jeux installés détectés automatiquement pour chaque plateforme, avec une recherche.
 - **Jouer** lance le jeu avec le compte actif ; **Ouvrir le répertoire** ouvre son dossier d'installation.
 - Les **jeux favoris** (étoile) s'affichent toujours en premier.
+- **Jouer** reste grisé (« Connexion… ») pendant que le launcher connecte le compte, et pendant une partie sur les launchers qui ne lancent qu'un jeu à la fois. La détection lit l'état du launcher lui-même : elle s'adapte à chaque PC.
 
 **Roblox**
 - Comptes ajoutés via la **page de connexion officielle de roblox.com** (captcha et 2FA gérés par Roblox).
