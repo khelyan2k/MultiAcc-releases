@@ -52,7 +52,7 @@ and run several Roblox accounts at the same time.
 
 | Platform | Account switching | Installed games | Highlights |
 |---|:---:|:---:|---|
-| **Epic Games** | ✅ | ✅ | Fortnite, Rocket League and every game of the Epic Games Launcher |
+| **Epic Games** | ✅ | ✅ | Fortnite, Rocket League… New and previous Epic Games Launcher |
 | **Riot Games** | ✅ | ✅ | League of Legends, VALORANT, Teamfight Tactics and other Riot games |
 | **Ubisoft Connect** | ✅ | ✅ | Every game installed through Ubisoft Connect |
 | **Rockstar Games** | ✅ | ✅ | Social Club accounts, GTA V, Red Dead Redemption 2… |
@@ -62,13 +62,15 @@ and run several Roblox accounts at the same time.
 
 **Accounts**
 - One-click switching on every platform, the active account is always shown.
+- **Profile pictures**: click an account's avatar to pick a letter, a number or a design from the catalog, or import an image.
 - Rename or remove an account at any time. Removing an account from MultiAcc **never deletes the real account**, only its local data.
 - The Dashboard shows the active account of each platform (four at a time, the others with the arrows) and your recently played games.
 
 **Games**
-- Installed games detected automatically for each platform, with search.
+- Installed games detected automatically for each platform, with their real icons (taken from each game's executable) and search.
 - **Play** launches the game with the active account; **Open folder** opens its install folder.
-- **Favorite games** (star) are always shown first.
+- **Favorite games** (star) are always shown first: one shared list, or a list per account.
+- **End task** closes an open game in one click, to quickly launch another one.
 - **Play** stays greyed out ("Signing in…") while the launcher signs in the account, and while a game is open on launchers that run one game at a time. Detection reads the launcher's own state, so it adapts to every PC.
 
 **Roblox**
@@ -133,7 +135,8 @@ Transparency matters for an app that handles game accounts. Here is exactly what
 <details>
 <summary><b>Epic Games</b></summary>
 
-- When you tick *Remember me*, the Epic Games Launcher keeps an encrypted session in its own configuration file (`GameUserSettings.ini`).
+- **New Epic Games Launcher**: its session is kept in `auth\access-token-prod.dpapi` (encrypted by Windows) and in an entry of the Windows Credential Manager. MultiAcc copies them when you save an account and puts them back when you switch. The tokens stay bound to this PC's device key: nothing is bypassed.
+- **Previous launcher**: when you tick *Remember me*, it keeps an encrypted session in its own configuration file (`GameUserSettings.ini`).
 - MultiAcc **copies that session** when you save an account, and **puts it back** when you switch: it closes the launcher, swaps the session, then restarts the launcher in the background.
 - Authentication is done by the launcher itself. MultiAcc **never sees your password** and **sends nothing over the network** for Epic Games.
 - Games are launched through the official `com.epicgames.launcher://` link, exactly as from the launcher.

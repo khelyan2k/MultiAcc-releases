@@ -52,7 +52,7 @@ et lancez plusieurs comptes Roblox en même temps.
 
 | Plateforme | Changement de compte | Jeux installés | Points forts |
 |---|:---:|:---:|---|
-| **Epic Games** | ✅ | ✅ | Fortnite, Rocket League et tous les jeux du launcher Epic Games |
+| **Epic Games** | ✅ | ✅ | Fortnite, Rocket League… Nouveau et ancien launcher Epic Games |
 | **Riot Games** | ✅ | ✅ | League of Legends, VALORANT, Teamfight Tactics et les autres jeux Riot |
 | **Ubisoft Connect** | ✅ | ✅ | Tous les jeux installés via Ubisoft Connect |
 | **Rockstar Games** | ✅ | ✅ | Comptes Social Club, GTA V, Red Dead Redemption 2… |
@@ -62,13 +62,15 @@ et lancez plusieurs comptes Roblox en même temps.
 
 **Comptes**
 - Changement de compte en un clic sur chaque plateforme, le compte actif est toujours affiché.
+- **Photos de profil** : cliquez sur l'avatar d'un compte pour choisir une lettre, un chiffre ou un motif du catalogue, ou importer une image.
 - Renommez ou retirez un compte à tout moment. Retirer un compte de MultiAcc **ne supprime jamais le vrai compte**, seulement ses données locales.
 - Le Dashboard affiche le compte actif de chaque plateforme (quatre à la fois, les suivantes avec les flèches) et vos derniers jeux lancés.
 
 **Jeux**
-- Jeux installés détectés automatiquement pour chaque plateforme, avec une recherche.
+- Jeux installés détectés automatiquement pour chaque plateforme, avec leur vraie icône (tirée de l'exécutable du jeu) et une recherche.
 - **Jouer** lance le jeu avec le compte actif ; **Ouvrir le répertoire** ouvre son dossier d'installation.
-- Les **jeux favoris** (étoile) s'affichent toujours en premier.
+- Les **jeux favoris** (étoile) s'affichent toujours en premier : une liste commune, ou une liste par compte.
+- **Fin de tâche** ferme un jeu ouvert en un clic, pour en lancer un autre rapidement.
 - **Jouer** reste grisé (« Connexion… ») pendant que le launcher connecte le compte, et pendant une partie sur les launchers qui ne lancent qu'un jeu à la fois. La détection lit l'état du launcher lui-même : elle s'adapte à chaque PC.
 
 **Roblox**
@@ -133,7 +135,8 @@ La transparence est essentielle pour une application qui gère des comptes de je
 <details>
 <summary><b>Epic Games</b></summary>
 
-- Quand vous cochez *Se souvenir de moi*, le launcher Epic Games garde une session chiffrée dans son propre fichier de configuration (`GameUserSettings.ini`).
+- **Nouveau launcher Epic Games** : sa session est gardée dans `auth\access-token-prod.dpapi` (chiffré par Windows) et dans une entrée du Gestionnaire d'identifiants Windows. MultiAcc les copie quand vous enregistrez un compte et les remet en place quand vous changez. Les jetons restent liés à la clé de ce PC : rien n'est contourné.
+- **Ancien launcher** : quand vous cochez *Se souvenir de moi*, il garde une session chiffrée dans son propre fichier de configuration (`GameUserSettings.ini`).
 - MultiAcc **copie cette session** quand vous enregistrez un compte, et **la remet en place** quand vous changez : il ferme le launcher, échange la session, puis redémarre le launcher en arrière-plan.
 - L'authentification est faite par le launcher lui-même. MultiAcc **ne voit jamais votre mot de passe** et **n'envoie rien sur le réseau** pour Epic Games.
 - Les jeux sont lancés via le lien officiel `com.epicgames.launcher://`, exactement comme depuis le launcher.

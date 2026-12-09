@@ -13,6 +13,7 @@ Include the MultiAcc version, your Windows version, the steps to reproduce and t
 
 - Saved sessions (Epic Games, Riot Games, Ubisoft Connect and Rockstar Games launcher sessions, Roblox session cookie) are encrypted with Windows DPAPI, tied to your Windows user account.
 - Accounts are recognised by their public ID only: no email or password is read.
+- For the new Epic Games Launcher, the session entry of the Windows Credential Manager is copied as is into the encrypted vault, never read or logged.
 - No password is ever stored.
 - Network requests are limited to official Roblox HTTPS endpoints and the GitHub releases page (update check). Nothing is sent for Epic Games, Riot Games, Ubisoft Connect or Rockstar Games.
 - Games, launchers and anti-cheat systems are never modified or bypassed.
@@ -38,6 +39,7 @@ Indiquez la version de MultiAcc, votre version de Windows, les étapes pour repr
 
 - Les sessions enregistrées (sessions des launchers Epic Games, Riot Games, Ubisoft Connect et Rockstar Games, cookie de session Roblox) sont chiffrées avec Windows DPAPI, liées à votre compte Windows.
 - Les comptes sont reconnus uniquement par leur identifiant public : aucun e-mail ni mot de passe n'est lu.
+- Pour le nouveau launcher Epic Games, l'entrée de session du Gestionnaire d'identifiants Windows est copiée telle quelle dans le coffre chiffré, jamais lue ni journalisée.
 - Aucun mot de passe n'est jamais enregistré.
 - Les requêtes réseau se limitent aux adresses HTTPS officielles de Roblox et à la page des versions GitHub (mises à jour). Rien n'est envoyé pour Epic Games, Riot Games, Ubisoft Connect ou Rockstar Games.
 - Les jeux, launchers et anti-triche ne sont jamais modifiés ni contournés.

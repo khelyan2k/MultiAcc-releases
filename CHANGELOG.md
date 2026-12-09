@@ -2,6 +2,23 @@
 
 **English** · [Français](#français)
 
+## [1.3.0] - 2026-12-09
+
+New Epic Games Launcher, game icons and profile pictures.
+
+### Added
+- Support for the new Epic Games Launcher: account switching, installed games and launching. The previous launcher is still supported.
+- Game icons, extracted automatically from their executables.
+- Profile picture for each account: click the avatar to pick a letter, a number or a design from the catalog, or import an image.
+- "End task" button to close an open game and quickly launch another one.
+- Per-account favorites: each account can have its own favorite games, or keep the shared list.
+
+### Improved
+- Cleaner Settings: only the settings themselves remain.
+
+### Security
+- New Epic launcher: its session is copied as is into MultiAcc's encrypted vault and stays bound to this PC.
+
 ## [1.2.1] - 2026-12-05
 
 More reliable game launching.
@@ -82,6 +99,23 @@ First public release.
 ---
 
 # Français
+
+## [1.3.0] - 09/12/2026
+
+Nouveau launcher Epic Games, icônes des jeux et photos de profil.
+
+### Nouveautés
+- Prise en charge du nouveau launcher Epic Games : changement de compte, jeux installés et lancement. L'ancien launcher reste pris en charge.
+- Icônes des jeux, extraites automatiquement de leurs exécutables.
+- Photo de profil pour chaque compte : cliquez sur l'avatar pour choisir une lettre, un chiffre ou un motif dans le catalogue, ou importer une image.
+- Bouton « Fin de tâche » pour fermer un jeu ouvert et en lancer un autre rapidement.
+- Favoris par compte : chaque compte peut avoir sa propre liste de jeux favoris, ou garder la liste commune.
+
+### Améliorations
+- Paramètres épurés : seuls les réglages restent affichés.
+
+### Sécurité
+- Nouveau launcher Epic : sa session est copiée telle quelle dans le coffre chiffré de MultiAcc et reste liée à ce PC.
 
 ## [1.2.1] - 05/12/2026
 
