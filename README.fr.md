@@ -63,6 +63,7 @@ et lancez plusieurs comptes Roblox en même temps.
 **Comptes**
 - Changement de compte en un clic sur chaque plateforme, le compte actif est toujours affiché.
 - **Photos de profil** : cliquez sur l'avatar d'un compte pour choisir une lettre, un chiffre ou un motif du catalogue, ou importer une image.
+- **Catégories** (Principal, Smurf…), affichage par catégorie ou en liste, recherche et pages, pour s'y retrouver avec beaucoup de comptes.
 - Renommez ou retirez un compte à tout moment. Retirer un compte de MultiAcc **ne supprime jamais le vrai compte**, seulement ses données locales.
 - Le Dashboard affiche le compte actif de chaque plateforme (quatre à la fois, les suivantes avec les flèches) et vos derniers jeux lancés.
 
@@ -71,6 +72,7 @@ et lancez plusieurs comptes Roblox en même temps.
 - **Jouer** lance le jeu avec le compte actif ; **Ouvrir le répertoire** ouvre son dossier d'installation.
 - Les **jeux favoris** (étoile) s'affichent toujours en premier : une liste commune, ou une liste par compte.
 - **Fin de tâche** ferme un jeu ouvert en un clic, pour en lancer un autre rapidement.
+- **Clic droit sur un jeu** pour le lancer, le fermer, ouvrir son dossier, l'ajouter aux favoris ou **transférer ses paramètres vers un autre compte** (touches, caméra, FOV…) : Rocket League et Fortnite, avec sauvegarde et annulation.
 - **Jouer** reste grisé (« Connexion… ») pendant que le launcher connecte le compte, et pendant une partie sur les launchers qui ne lancent qu'un jeu à la fois. La détection lit l'état du launcher lui-même : elle s'adapte à chaque PC.
 
 **Roblox**

@@ -2,6 +2,23 @@
 
 **English** · [Français](#français)
 
+## [1.4.0] - 2026-12-12
+
+Account categories and game settings transfer.
+
+### Added
+- Transfer a game's settings to another account (keybinds, camera, FOV…) by right-clicking the game: Rocket League and Fortnite. A backup is made and the transfer can be undone.
+- Right-click menu on each game: play, end task, open folder, favorite, settings transfer.
+- Account categories, with a category or list view.
+- Account search and paged list.
+
+### Fixed
+- VALORANT and other Riot games launch directly from MultiAcc: the Riot Client stays minimized instead of waiting for a click on "Play".
+- No more "sign-in required" warning while a game is open.
+
+### Security
+- Riot games are launched through the Riot Client's local interface, on this PC only (127.0.0.1): nothing is sent elsewhere.
+
 ## [1.3.0] - 2026-12-09
 
 New Epic Games Launcher, game icons and profile pictures.
@@ -99,6 +116,23 @@ First public release.
 ---
 
 # Français
+
+## [1.4.0] - 12/12/2026
+
+Catégories de comptes et transfert des paramètres des jeux.
+
+### Nouveautés
+- Transfert des paramètres d'un jeu vers un autre compte (touches, caméra, FOV…) par clic droit sur le jeu : Rocket League et Fortnite. Une sauvegarde est faite et le transfert peut être annulé.
+- Menu par clic droit sur chaque jeu : jouer, fin de tâche, ouvrir le répertoire, favori, transfert des paramètres.
+- Catégories de comptes, avec un affichage par catégorie ou en liste.
+- Recherche dans les comptes et affichage par pages.
+
+### Corrections
+- VALORANT et les autres jeux Riot se lancent directement depuis MultiAcc : le Riot Client reste réduit au lieu d'attendre un clic sur « Jouer ».
+- Plus d'avertissement « connexion requise » pendant qu'un jeu est ouvert.
+
+### Sécurité
+- Le lancement des jeux Riot passe par l'interface locale du Riot Client, uniquement sur ce PC (127.0.0.1) : rien n'est envoyé ailleurs.
 
 ## [1.3.0] - 09/12/2026
 

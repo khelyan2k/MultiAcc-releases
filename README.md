@@ -63,6 +63,7 @@ and run several Roblox accounts at the same time.
 **Accounts**
 - One-click switching on every platform, the active account is always shown.
 - **Profile pictures**: click an account's avatar to pick a letter, a number or a design from the catalog, or import an image.
+- **Categories** (Main, Smurf…), a category or list view, search and paging, to stay organised with many accounts.
 - Rename or remove an account at any time. Removing an account from MultiAcc **never deletes the real account**, only its local data.
 - The Dashboard shows the active account of each platform (four at a time, the others with the arrows) and your recently played games.
 
@@ -71,6 +72,7 @@ and run several Roblox accounts at the same time.
 - **Play** launches the game with the active account; **Open folder** opens its install folder.
 - **Favorite games** (star) are always shown first: one shared list, or a list per account.
 - **End task** closes an open game in one click, to quickly launch another one.
+- **Right-click a game** to play, end it, open its folder, add it to favorites or **transfer its settings to another account** (keybinds, camera, FOV…): Rocket League and Fortnite, with a backup and undo.
 - **Play** stays greyed out ("Signing in…") while the launcher signs in the account, and while a game is open on launchers that run one game at a time. Detection reads the launcher's own state, so it adapts to every PC.
 
 **Roblox**
