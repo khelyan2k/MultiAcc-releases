@@ -63,7 +63,7 @@ and run several Roblox accounts at the same time.
 **Accounts**
 - One-click switching on every platform, the active account is always shown.
 - **Profile pictures**: click an account's avatar to pick a letter, a number or a design from the catalog, or import an image.
-- **Categories** (Main, Smurf…), a category or list view, search and paging, to stay organised with many accounts.
+- **Categories** shown as cards (a click opens the category), **favorite accounts** first, custom order or sort by name / recent use, search and paging, and a **right-click menu** on each account.
 - Rename or remove an account at any time. Removing an account from MultiAcc **never deletes the real account**, only its local data.
 - The Dashboard shows the active account of each platform (four at a time, the others with the arrows) and your recently played games.
 
@@ -72,7 +72,9 @@ and run several Roblox accounts at the same time.
 - **Play** launches the game with the active account; **Open folder** opens its install folder.
 - **Favorite games** (star) are always shown first: one shared list, or a list per account.
 - **End task** closes an open game in one click, to quickly launch another one.
-- **Right-click a game** to play, end it, open its folder, add it to favorites or **transfer its settings to another account** (keybinds, camera, FOV…): Rocket League and Fortnite, with a backup and undo.
+- **Right-click a game** to play, end it, open its folder, add it to favorites or manage **its settings per account** (keybinds, camera, FOV…): Rocket League, Fortnite and VALORANT, with a backup and undo.
+- **Windows graphics mode** (power saving / high performance) and **game language** from the same right-click menu, plus an **Open / Close** button for each launcher.
+- **Game settings window** (right-click a game): save settings profiles, apply them to any account, transfer them from one account to another, and export / import them as a file.
 - **Play** stays greyed out ("Signing in…") while the launcher signs in the account, and while a game is open on launchers that run one game at a time. Detection reads the launcher's own state, so it adapts to every PC.
 
 **Roblox**
@@ -194,6 +196,8 @@ Transparency matters for an app that handles game accounts. Here is exactly what
 | `users.roblox.com/v1/users/authenticated` | Roblox account name |
 | `auth.roblox.com/v1/authentication-ticket`, `auth.roblox.com/v1/session/refresh` | Roblox launch ticket and session renewal |
 | `games.roblox.com/v1/games/multiget-place-details` | Roblox game name |
+
+To report a problem, use *Settings → Export logs* and send the file it creates (your user name, PC name and e-mails are masked).
 
 Found a security issue? See [SECURITY.md](SECURITY.md).
 

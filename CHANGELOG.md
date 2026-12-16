@@ -2,6 +2,41 @@
 
 **English** · [Français](#français)
 
+## [1.5.1] - 2026-12-16
+
+Game settings and VALORANT.
+
+### Added
+- "Game settings" window by right-clicking a game (Rocket League, Fortnite, VALORANT): named settings profiles, applied to any account, and direct transfer from one account to another. A backup is made before each change.
+- Export and import profiles as a file, to keep or share them.
+- Dashboard: the game being played shows on its platform card ("Playing · VALORANT").
+
+### Improved
+- Account names stay readable: the category tag shrinks first.
+
+### Fixed
+- VALORANT really launches from MultiAcc, with the Riot Client hidden, even when the client checks the game before launching it.
+- The dashboard updates on its own (launcher open or closed, game in progress), without switching tabs.
+- "Used … ago" updates when a game is launched, not only when switching accounts.
+
+## [1.5.0] - 2026-12-12
+
+Better organised accounts.
+
+### Added
+- Categories as cards: a click opens the category in its own window, with its accounts. A category can be renamed or removed in one step.
+- Favorite accounts (star), always shown first.
+- Account sorting: custom order (move up, move down), by name or by recent use.
+- Right-click an account: use, favorite, move, category, profile picture, rename, remove.
+- Settings: "Export logs" creates a file to send when reporting a problem (user name, PC name and e-mails masked).
+- VALORANT settings transfer to another account (crosshair, sensitivity, keybinds, graphics).
+- Open / Close button next to each launcher's name and on its dashboard card (closing is refused while one of its games is open).
+- Right-click a game: Windows graphics mode (let Windows decide, power saving, high performance).
+- Right-click a game: game language, among those it offers (Riot games, Rocket League).
+
+### Improved
+- The Riot Client stays hidden while a game launches, like the Epic launcher. It only shows up when a sign-in is needed.
+
 ## [1.4.0] - 2026-12-12
 
 Account categories and game settings transfer.
@@ -116,6 +151,41 @@ First public release.
 ---
 
 # Français
+
+## [1.5.1] - 16/12/2026
+
+Paramètres des jeux et VALORANT.
+
+### Nouveautés
+- Fenêtre « Paramètres du jeu » par clic droit (Rocket League, Fortnite, VALORANT) : profils de paramètres nommés, application à n'importe quel compte, transfert direct d'un compte à l'autre. Une sauvegarde est faite avant chaque changement.
+- Export et import des profils en fichier, pour les garder ou les partager.
+- Tableau de bord : le jeu en cours s'affiche sur la carte de sa plateforme (« En jeu · VALORANT »).
+
+### Améliorations
+- Le nom du compte reste lisible : l'étiquette de catégorie se raccourcit en premier.
+
+### Corrections
+- VALORANT se lance vraiment depuis MultiAcc, Riot Client masqué, même quand le client vérifie le jeu avant de le lancer.
+- Le tableau de bord se met à jour seul (launcher ouvert ou fermé, jeu en cours), sans changer d'onglet.
+- « Utilisé il y a… » se met à jour au lancement d'un jeu, pas seulement au changement de compte.
+
+## [1.5.0] - 12/12/2026
+
+Comptes mieux organisés.
+
+### Nouveautés
+- Catégories en cartes : un clic ouvre la catégorie dans sa fenêtre, avec ses comptes. Une catégorie se renomme ou se retire en un geste.
+- Comptes favoris (étoile), toujours affichés en premier.
+- Tri des comptes : ordre personnalisé (monter, descendre), par nom ou par utilisation récente.
+- Clic droit sur un compte : utiliser, favori, déplacer, catégorie, photo de profil, renommer, retirer.
+- Paramètres : « Exporter les journaux » crée un fichier à envoyer pour signaler un problème (nom d'utilisateur, nom du PC et e-mails masqués).
+- Transfert des paramètres de VALORANT vers un autre compte (viseur, sensibilité, touches, graphismes).
+- Bouton Ouvrir / Fermer à côté du nom de chaque launcher et sur ses cartes du tableau de bord (la fermeture est refusée si un de ses jeux est ouvert).
+- Clic droit sur un jeu : mode graphique Windows (laisser Windows décider, économie d'énergie, hautes performances).
+- Clic droit sur un jeu : langue du jeu, parmi celles qu'il propose (jeux Riot, Rocket League).
+
+### Améliorations
+- Le Riot Client reste masqué pendant le lancement d'un jeu, comme le launcher Epic. Il ne s'affiche que si une connexion est nécessaire.
 
 ## [1.4.0] - 12/12/2026
 
